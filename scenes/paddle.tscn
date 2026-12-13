@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cfxl62ij4xlrw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_31swd"]
+size = Vector2(20, 100)
+
+[node name="Paddle" type="CharacterBody2D" unique_id=992697413]
+motion_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=205116643]
+shape = SubResource("RectangleShape2D_31swd")
+
+[node name="Appearance" type="Polygon2D" parent="." unique_id=412965013]
+color = Color(0.09054079, 0.19498551, 0.46875, 1)
+polygon = PackedVector2Array(-10, -50, 10, -50, 10, 50, -10, 50)
