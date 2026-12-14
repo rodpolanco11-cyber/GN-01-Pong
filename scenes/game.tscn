@@ -8,3 +8,6 @@
 [node name="Player" parent="." unique_id=992697413 instance=ExtResource("1_uwrxv")]
 position = Vector2(50, 270)
 script = ExtResource("2_yqjtg")
+
+[node name="Opponent" parent="." unique_id=1836147052 instance=ExtResource("1_uwrxv")]
+position = Vector2(910, 270)
