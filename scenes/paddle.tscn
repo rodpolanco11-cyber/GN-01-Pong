@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://cfxl62ij4xlrw"]
 
+[ext_resource type="Script" uid="uid://bfamsaoqg6c2r" path="res://scripts/paddle.gd" id="1_3xiby"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_31swd"]
 size = Vector2(20, 100)
 
 [node name="Paddle" type="CharacterBody2D" unique_id=992697413]
 motion_mode = 1
+script = ExtResource("1_3xiby")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=205116643]
 shape = SubResource("RectangleShape2D_31swd")

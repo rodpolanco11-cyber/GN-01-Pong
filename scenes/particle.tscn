@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bkdbkaby64ci5"]
+
+[ext_resource type="Script" uid="uid://chkqfqljotugm" path="res://scripts/particle.gd" id="1_jw3tu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tki4y"]
+radius = 8.0
+
+[node name="Particle" type="CharacterBody2D" unique_id=30176921]
+motion_mode = 1
+script = ExtResource("1_jw3tu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=53035962]
+shape = SubResource("CircleShape2D_tki4y")
+
+[node name="Appearrance" type="Polygon2D" parent="." unique_id=1294549228]
+polygon = PackedVector2Array(0, -8, 5.66, -5.66, 8, 0, 5.66, 5.66, 0, 8, -5.66, 5.66, -8, 0, -5.66, -5.66)
